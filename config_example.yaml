@@ -1,0 +1,46 @@
+llm:
+  provider: "dashscope"
+  model_name: ""
+  api_key: "你的API-Key填这里"        # ← 留空
+  base_url: ""
+  temperature: 0.0
+  max_tokens: 2000
+
+embedding:
+  model_name: "text-embedding-v3"
+  api_key: "你的API-Key填这里"        # ← 留空
+  base_url: ""
+  batch_size: 100
+
+chunk:
+  chunk_size: 1000
+  chunk_overlap: 200
+
+retrieval:
+  top_k: 5
+  similarity_threshold: -1.0
+  use_hybrid: false
+  use_reranker: false
+
+vectorstore:
+  provider: "chroma"
+  persist_directory: "./data/chroma"
+  collection_name: "omnirag"
+
+memory:
+  short_term_max_turns: 10
+  long_term_enabled: true
+  persist_directory: "./data/memory"
+
+cache:
+  enabled: true
+  max_size: 1000
+  ttl_seconds: 3600
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+
+documents:
+  source_path: "data/test_docs"
