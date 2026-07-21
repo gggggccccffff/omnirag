@@ -23,10 +23,6 @@ OmniRAG 是一个通用的 RAG（检索增强生成）系统。把你的文档�
 -  答案缓存，相同问题秒回
 -  自带聊天界面
 
-### 项目地址
-http://localhost:8000/chat # 聊天页面
-http://localhost:8000/docs # API文档
-http://localhost:8000/health # 健康检查
 
 
 ---
